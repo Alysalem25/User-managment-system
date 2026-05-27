@@ -1,0 +1,42 @@
+### Create new user
+# GET  http://localhost:5000/api/countries
+# Content-Type: application/json
+
+###
+
+# GET  http://localhost:5000/api/categories/6981fe7ed188377ff3917b6c
+# Content-Type: application/json
+
+###
+
+# GET http://localhost:5000/api/users
+# Content-Type: application/json
+
+### 
+
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "aly",
+  "email": "aly1@gmail.com",
+  "password": "aA123456",
+  "number": "432235234",
+  "role":"admin",
+  "images": [
+  ],
+  "permissions": [
+    "manage_users",
+    "manage_clients"
+  ]
+}
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "aly1@gmail.com",
+  "password": "aA123456"
+}
+  
